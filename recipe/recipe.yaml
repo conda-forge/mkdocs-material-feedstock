@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mkdocs-material
-  version: "9.8.2"
+  version: "9.8.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mkdocs_material-${{ version }}.tar.gz
-  sha256: 005d942bdbfa22efa049f4818c31d42fb36bed6d362adb641dd7a2e948078f9d
+  sha256: 2f35b1ae91adb42ce98049e4c53fcadca7739a19d4037eb1968cc505114a1b4e
 
 build:
   number: 0
